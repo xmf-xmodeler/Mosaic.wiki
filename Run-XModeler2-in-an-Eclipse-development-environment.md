@@ -1,4 +1,4 @@
-The following instructions describe how to check-out the current XModeler2 sources from the Git project repository and run XModeler2 from inside an Eclipse development environment. They have been tested with an Eclipse Standard 4.4 (Luna) distribution from http://eclipse.org/downloads/, started with an empty workspace. Other versions and configurations are also likely to work, too, because XModeler2 no longer makes use of specific Eclipse functionality, and does not require to use any pre-packaged Eclipse distribution.
+The following instructions describe how to check-out the current XModeler2 sources from the Git project repository and run XModeler2 from inside an Eclipse development environment. They have been tested with an Eclipse Standard 4.4 (Luna) distribution from http://eclipse.org/downloads/ using a new empty workspace. Other versions and configurations are likely to work, because XModeler2 no longer makes use of specific Eclipse functionality, and does not require to use any pre-packaged Eclipse distribution.
 
 Before starting Eclipse, check if there is a git/ folder already existing in your home-directory, and if so, make sure there are no sub-folders git/XMF/ and git/Mosaic/ already in it, otherwise rename or remove them. In these folders, Eclipse's Git plug-in will store the project files and maintain its local repositories.
 
@@ -6,7 +6,7 @@ Before starting Eclipse, check if there is a git/ folder already existing in you
 
 2. Select "Clone a Git repository" and enter the URL https://github.com/xmf-xmodeler/XMF.git for cloning. If you have github user credentials with writing permission to the repository, enter your username and password in the "Authentication" section. Hit "Next" two times, check "Import all existing projects after clone finishes", then click "Finish".
 
-3. Click the button "Clone a Git repository and add the clone to this view" (displayed as a repository symbol with a round blue arrow) on top of the Git Repositories view, and clone from the URL https://github.com/xmf-xmodeler/Mosaic.git in the same way as above.
+3. Click the button "Clone a Git repository and add the clone to this view" (displayed as a repository symbol with a round blue arrow) on top of the Git Repositories view, and again clone from the URL https://github.com/xmf-xmodeler/Mosaic.git in the same way as above.
 
 4. Switch back to the Java perspective. The above steps have also checked-out a documentation project named Book, which is not required and may be disabled by right-click/Close Project.
 
