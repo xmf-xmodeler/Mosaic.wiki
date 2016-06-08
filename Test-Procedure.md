@@ -41,3 +41,7 @@ calculate (1-a)
 - * - = -
 
 call garbage collector explicitly
+
+generate big sequence and sort
+
+generate big class diagram and check some operations
