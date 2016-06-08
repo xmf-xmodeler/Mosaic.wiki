@@ -22,10 +22,15 @@ Create XMF file (from given template), save, compile
 
 Test code snippet(s) via command line
 
+Load prepared model, XTools def., and instance model from files
+
 
 ### Manual Modeling Tests
 
-Create test model 1
+Create test model Order Demo [Order OrderPosition Customer Product, Summen über Inst.]
+
+Create test model ITML
+
 
 ### Automatic Tests
 xxx
