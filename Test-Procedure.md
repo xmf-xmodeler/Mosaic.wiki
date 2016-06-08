@@ -32,8 +32,12 @@ Create test model Order Demo [Order OrderPosition Customer Product, Summen über
 Create test model ITML
 
 
-### Automatic Tests
-xxx
+### Automatic Tests (present results as "green", "red")
 
+expression to test operator precedence
 
+calculate (1-a)
 
+- * - = -
+
+call garbage collector explicitly
