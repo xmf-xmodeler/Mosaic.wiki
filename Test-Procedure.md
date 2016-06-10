@@ -12,6 +12,7 @@
     * Rename Class with name Clash: [RenameClassNameClashTest](RenameClassNameClashTest)
     * Rename Class with invalid name: [RenameClassNameInvalidTest](RenameClassNameInvalidTest)
     * Delete Class: [DeleteClassTest](DeleteClassTest)
+  * Repeat with Attributes and Operations accordingly (7 + 7 = 14 Tests)
 * Multilevel
   * Class Levels
   * Attribute Levels
