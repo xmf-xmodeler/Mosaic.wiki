@@ -7,6 +7,7 @@
   * Check Diagram <-> Tree <-> Model
     * Create Class: [CreateClassTest](CreateClassTest)
     * Create Class with name Clash: [CreateClassNameClashTest](CreateClassNameClashTest)
+    * Create Class with invalid name: [CreateClassNameInvalidTest](CreateClassNameInvalidTest)
     * Delete Class: [DeleteClassTest](DeleteClassTest)
 * Multilevel
   * Class Levels
