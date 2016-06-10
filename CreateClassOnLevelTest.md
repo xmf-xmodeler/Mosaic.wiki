@@ -7,6 +7,7 @@ Add a class via the Toolbar with the chosen name (left of diagram) on level
 * 0 (Is that possible?)
 * 1 to 5 (normal range)
 * any random high number (10 or 100 or 1729 ...)
+
 ## Post
 A class node and a class box appear with the chosen name and the chosen level
 The colors should be: 
