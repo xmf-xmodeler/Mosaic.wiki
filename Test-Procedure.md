@@ -8,6 +8,9 @@
     * Create Class: [CreateClassTest](CreateClassTest)
     * Create Class with name Clash: [CreateClassNameClashTest](CreateClassNameClashTest)
     * Create Class with invalid name: [CreateClassNameInvalidTest](CreateClassNameInvalidTest)
+    * Rename Class: [Rename ClassTest](RenameClassTest)
+    * Rename Class with name Clash: [RenameClassNameClashTest](RenameClassNameClashTest)
+    * Rename Class with invalid name: [RenameClassNameInvalidTest](RenameClassNameInvalidTest)
     * Delete Class: [DeleteClassTest](DeleteClassTest)
 * Multilevel
   * Class Levels
