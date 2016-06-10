@@ -5,7 +5,7 @@
 ## Tests on Diagrams
 * General
  * Check Diagram <-> Tree <-> Model
-  * Delete Class [DeleteClassTest]
+  * Delete Class [DeleteClassTest](DeleteClassTest)
 * Multilevel
  * Class Levels
  * Attribute Levels
