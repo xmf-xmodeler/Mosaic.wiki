@@ -2,6 +2,16 @@
 
 (all possible modes of invoking functionality by menu/keyboard:)
 
+## Tests on Diagrams
+* General
+ * Check Diagram <-> Tree <-> Model
+  * Delete Class [DeleteClassTest]
+* Multilevel
+ * Class Levels
+ * Attribute Levels
+ * Method Levels
+ * Delegation
+
 Test saving/loading of system images
 
 Test saving/loading of projects
