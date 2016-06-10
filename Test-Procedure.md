@@ -16,7 +16,14 @@
 * Multilevel
   * Class Levels
     * Create class on given level [CreateClassOnLevelTest](CreateClassOnLevelTest)
+    * Instantiate class
   * Attribute Levels
+    * Add intrinsic attribute
+    * Instantiate to given level
+    * Access on instatntiated level
+    * Try to access on intermediate level (must fail)
+    * Rename attribute
+    * Add/Rename attribute with name clash on other level
   * Method Levels
   * Delegation
 
