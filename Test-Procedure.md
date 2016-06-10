@@ -4,13 +4,15 @@
 
 ## Tests on Diagrams
 * General
- * Check Diagram <-> Tree <-> Model
-  * Delete Class [DeleteClassTest](DeleteClassTest)
+  * Check Diagram <-> Tree <-> Model
+    * Create Class: [CreateClassTest](CreateClassTest)
+    * Create Class with name Clash: [CreateClassNameClashTest](CreateClassNameClashTest)
+    * Delete Class: [DeleteClassTest](DeleteClassTest)
 * Multilevel
- * Class Levels
- * Attribute Levels
- * Method Levels
- * Delegation
+  * Class Levels
+  * Attribute Levels
+  * Method Levels
+  * Delegation
 
 Test saving/loading of system images
 
