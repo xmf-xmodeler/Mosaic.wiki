@@ -16,4 +16,8 @@ Before starting Eclipse, check if there is a git/ folder already existing in you
 
 7. Edit the file GUI-XMF2/ini.txt and adapt the paths for the entries "-arg/home" and "-images" according to the location of your git/XMF/com.ceteva.xmf.system/ folder. The entries "-arg/images", "-arg/initFile", and "-arg/projects" are optional and can either be set to paths of your choice, or may be commented out.
 
-8. Start XModeler2 for the first time by right-clicking on the GUI-XMF2 project, Run as.../Java Application, and select "XModeler - tool.xmodeler" from the list of available main classes. After this, the application will be included in Eclipse's run history list and can quickly be started by pressing the round green "Run" button in the Eclipse toolbar. 
+8. Start XModeler2 for the first time by right-clicking on the GUI-XMF2 project, Run as.../Java Application, and select "XModeler - tool.xmodeler" from the list of available main classes. The XModeler will terminate with a "ArrayIndexOutOfBoundsException". 
+
+9. After this, the application will be included in Eclipse's run history list. Click on "Run Configuration" in the Eclipse's run history list and select "XModeler". Click on "Arguments" and insert "./ini.txt" into "Program arguments". Click on "Run" in order to execute the XModeler2.
+
+10. Now the XModeler can quickly be started by pressing the round green "Run" button in the Eclipse toolbar. 
