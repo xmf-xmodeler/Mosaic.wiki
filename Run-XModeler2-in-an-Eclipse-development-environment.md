@@ -12,7 +12,7 @@ Before starting Eclipse, check if there is a git/ folder already existing in you
 4. Switch back to the Java perspective. The above steps have also checked-out a documentation project named Book, which is not required and may be disabled by right-click/Close Project.
 
 5. Right-click the GUI-XMF2 project, choose Properties, in the Java Build Path section select the Libraries tab, remove the entry swt.jar, and add via "Add Jars..." the file GUI-XMF2/libs/swt-3.7.2-XXX-YYbit-debug.jar suitable for your system.
-****#Comment: change to correct jars! ****
+****#Comment: change to correct jars!****
 
 6. In case you are using an operating systems other than Windows, Linux, or MacOSX, download the corresponding SWT 3.7.2 binary library file for your system from the bottom of the page http://archive.eclipse.org/eclipse/downloads/drops/R-3.7.2-201202080800/, unpack it, and copy the file swt-debug.jar to git/Mosaic/lib/. In Eclipse, refresh the lib/ folder in the GUI-XMF2 project (select it and hit F5), then include swt-debug.jar into the build path after removing swt.jar as described in the previous step.
 ****#Comment: not required for now -> remove****
